@@ -1,0 +1,200 @@
+{
+  "project_info": {
+    "project_number": "856276416659",
+    "project_id": "whatsapp-dd9b9",
+    "storage_bucket": "whatsapp-dd9b9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:c8ea9b9f9cfd200ac43566",
+        "android_client_info": {
+          "package_name": "com.company.adidas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:b6f3f84ad41d621ac43566",
+        "android_client_info": {
+          "package_name": "com.company.cyberlinio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:97ae39bd51269c49c43566",
+        "android_client_info": {
+          "package_name": "com.company.decora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:1674f9656ac81cd3c43566",
+        "android_client_info": {
+          "package_name": "com.company.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:0b7ccaa2b5fe8d5fc43566",
+        "android_client_info": {
+          "package_name": "com.company.fresh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:9a566395f2d53a66c43566",
+        "android_client_info": {
+          "package_name": "com.company.vaykart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:a083085b54f796c5c43566",
+        "android_client_info": {
+          "package_name": "com.example.ekart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:75da4d11827d47dac43566",
+        "android_client_info": {
+          "package_name": "com.example.jiksapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:de64f8f4a85b5689c43566",
+        "android_client_info": {
+          "package_name": "com.example.talkiee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856276416659:android:d77f651cebe4fe5dc43566",
+        "android_client_info": {
+          "package_name": "com.example.ui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFQLLL8a_4sqqFZMuCOW41E7IJfPH4v4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
